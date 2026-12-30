@@ -1,11 +1,11 @@
 # HTMLgo
 \#\# 关于 HMCLgo
 
-HMCLgo 是一个安卓应用，让你**像做 PPT 一样做网页**，不用写代码。
+HTCLgo 是一个安卓应用，让你**像做 PPT 一样做网页**，不用写代码。
 
 拖拽元素、改改颜色、加个绑定，就能做出一个网站，导出即得到可以直接打开的 HTML。
 
-当前版本：**Beta1.0**
+当前版本：**Beta2.0**
 
 \#\# 功能
 
@@ -75,9 +75,9 @@ MIT License
 
 \-\-\-
 
-\#\# About HMCLgo
+\#\# About HTCLgo
 
-HMCLgo is an Android app that lets you **build web pages like making a PowerPoint slide deck** — without writing code.
+HTCLgo is an Android app that lets you **build web pages like making a PowerPoint slide deck** — without writing code.
 
 Drag elements around, change colors, add a few bindings, and you get a website. Export it and you have plain HTML you can open anywhere.
 
